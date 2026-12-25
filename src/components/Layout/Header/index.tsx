@@ -50,8 +50,11 @@ export default function Header() {
         </nav>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <Link href="/login" className="rounded-lg px-4 py-2.5 text-sm font-semibold text-[#273752] transition hover:bg-[#edf3fc]">
-            Sign in
+          <Link
+            href="/demo"
+            className="rounded-lg px-4 py-2.5 text-sm font-semibold text-[#273752] transition hover:bg-[#edf3fc]"
+          >
+            Interactive preview
           </Link>
           <Link
             href={EARLY_ACCESS_URL}
@@ -90,8 +93,12 @@ export default function Header() {
             ))}
           </nav>
           <div className="mt-2 grid grid-cols-2 gap-2 border-t border-[#e2e9f3] pt-3">
-            <Link href="/login" onClick={() => setOpen(false)} className="rounded-xl border border-[#d8e2ef] px-4 py-3 text-center text-sm font-semibold text-[#273752]">
-              Sign in
+            <Link
+              href="/demo"
+              onClick={() => setOpen(false)}
+              className="rounded-xl border border-[#d8e2ef] px-4 py-3 text-center text-sm font-semibold text-[#273752]"
+            >
+              Interactive preview
             </Link>
             <Link
               href={EARLY_ACCESS_URL}
